@@ -1,0 +1,123 @@
+{
+
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties" : false,
+    "required": ["head", "frames"],
+    "$defs": {
+        "Color": {
+            "oneOf": [
+                {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "items" : {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 255
+                    }
+                },
+                {
+                    "type" : "string",
+                    "enum": [
+                        "red",
+                        "green",
+                        "blue",
+                        "black",
+                        "yellow",
+                        "magenta",
+                        "cyan",
+                        "white",
+                        "bright_black",
+                        "bright_red",
+                        "bright_green",
+                        "bright_blue",
+                        "bright_yellow",
+                        "bright_magenta",
+                        "bright_cyan",
+                        "bright_white"
+                    ]
+                }
+            ]
+        }
+    },
+    "type": "object",
+    "properties": {
+        "head" : {
+            "type": "object",
+            "additionalProperties" : false,
+            "required": ["format_version", "name", "fps", "loop"],
+            "properties": {
+                "format_version": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "description": {
+                    "type": "string"
+                },
+                "author": {
+                    "type": "string"
+                },
+                "fps": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                },
+                "loop": {
+                    "type": "boolean"
+                },
+                "canvas": {
+                    "type": "object",
+                    "required": ["width", "height"],
+                    "additionalProperties" : false,
+                    "properties": {
+                        "width": {
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "height": {
+                            "type": "integer",
+                            "minimum": 1
+                        }
+                    }
+                }
+            }
+        },
+        "frames": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["segments"],
+                "properties": {
+                    "duration": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0
+                        },
+                    "segments": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": ["content"],
+                            "properties": {
+                                "content": {
+                                    "type": "string",
+                                    "minLength": 1
+                                },
+                                "foreground": {
+                                    "$ref": "#/$defs/Color"
+                                },
+                                "background": {
+                                    "$ref": "#/$defs/Color"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
