@@ -1,0 +1,38 @@
+[project]
+name = "tir"
+version = "0.1.0"
+description = "A Python library for creating and playing text-based terminal animations"
+
+readme = "README.md"
+requires-python = ">=3.11"
+
+license = "MIT"
+license-files = [ "./LICENSE" ]
+
+authors = [
+    { name = "Vector88zr", email = "amirsaadatmandfard888@gmail.com"}
+]
+
+keywords = [
+    "terminal",
+    "animation",
+    "python",
+    "text",
+    "ansi",
+    "cli"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[build-system]
+requires = [ "hatchling" ]
+build-backend = "hatchling.build"
