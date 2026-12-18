@@ -1,8 +1,8 @@
-# TIR
+# TIR (Codename)
 
 **A Python library for creating, managing, and playing text-based animations in the terminal.**
 
-TIR is an open-source Python library designed to make terminal animations easier to create, organize, store, and play.
+TIR is the current codename of an open-source Python library designed to make terminal animations easier to create, organize, store, and play.
 
 It aims to provide a simple and flexible API for working with text-based animations, including colored text, frame timing, and playback control.
 
@@ -30,7 +30,7 @@ Usage examples and API documentation will be added as development progresses.
 
 ## Animation Format
 
-TIR uses a JSON-based animation format with the `.anim` file extension.
+The project uses a JSON-based animation format with the `.anim` file extension.
 
 Each animation file is organized into two main sections:
 
@@ -41,7 +41,7 @@ The format is designed to be human-readable and easy to edit.
 
 ## Project Goals
 
-TIR aims to provide a lightweight and reusable foundation for terminal-based animation workflows.
+The project aims to provide a lightweight and reusable foundation for terminal-based animation workflows.
 
 The core library is being developed independently of any graphical interface, allowing other tools and applications to build on top of it.
 
@@ -65,4 +65,4 @@ Please check the project's issues before starting work on major changes.
 
 ## License
 
-TIR is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
