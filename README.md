@@ -47,9 +47,9 @@ The core library is being developed independently of any graphical interface, al
 
 ## Roadmap
 
-- [ ] Define core data models.
-- [ ] Implement animation validation.
-- [ ] Design the `.anim` file format.
+- [x] Define core data models.
+- [x] Implement animation validation.
+- [x] Design the `.anim` file format.
 - [ ] Implement animation loading and saving.
 - [ ] Implement terminal rendering.
 - [ ] Implement animation playback.
