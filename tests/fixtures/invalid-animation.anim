@@ -1,0 +1,19 @@
+{
+    "head": {
+        "format_version": "1.0",
+        "name": "Broken Animation",
+        "fps": 2,
+        "loop": true
+    },
+    "frames": [
+        {
+            "duration": 500,
+            "segments": [
+                {
+                    "content": "Hello",
+                    "foreground": "not_a_valid_color"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "head": {
+        "format_version": "1.0",
+        "name": "Test Animation",
+        "fps": 2,
+        "loop": true,
+        "description": "A test animation for TIR loader",
+        "author": "TIR"
+    },
+    "frames": [
+        {
+            "duration": 500,
+            "segments": [
+                {
+                    "content": "Hello ",
+                    "foreground": "bright_green"
+                },
+                {
+                    "content": "World!"
+                }
+            ]
+        },
+        {
+            "duration": 500,
+            "segments": [
+                {
+                    "content": "Hello again",
+                    "foreground": "bright_cyan"
+                },
+                {
+                    "content": "TIR!",
+                    "background": "black"
+                }
+            ]
+        }
+    ]
+}
